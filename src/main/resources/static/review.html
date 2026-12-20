@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Review | Newgen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Loan Review</h1>
+        <p>Approve or reject loan applications awaiting review.</p>
+
+        <form id="reviewForm">
+
+            <label>Application ID</label>
+            <input type="number" name="applicationId" min="1" required>
+
+            <label>Reviewer Code</label>
+            <input type="text" name="reviewerCode" required>
+
+            <label>Decision</label>
+            <select name="decision" id="decision" required>
+                <option value="APPROVED">Approve</option>
+                <option value="REJECTED">Reject</option>
+            </select>
+
+            <label>Decision Reason</label>
+            <textarea name="reason" id="reason"
+                placeholder="Enter reason (required for rejection)"></textarea>
+
+            <button type="submit">Submit Decision</button>
+        </form>
+
+        <div id="reviewResult"></div>
+
+        <br>
+        <a href="index.html">Back to Dashboard</a>
+    </div>
+
+    <script src="review.js"></script>
+</body>
+</html>

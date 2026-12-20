@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Banking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Core Banking Records</h1>
+        <p>View all successfully disbursed loan records.</p>
+
+        <button onclick="loadRecords()">Refresh Records</button>
+
+        <div id="message"></div>
+
+        <div style="overflow-x:auto;">
+            <table id="recordsTable">
+                <thead>
+                    <tr>
+                        <th>Application ID</th>
+                        <th>Customer ID</th>
+                        <th>Customer Name</th>
+                        <th>Address</th>
+                        <th>DOB</th>
+                        <th>KYC</th>
+                        <th>Approved Amount</th>
+                        <th>Disbursed Amount</th>
+                        <th>Disbursed Date</th>
+                    </tr>
+                </thead>
+                <tbody id="recordsBody"></tbody>
+            </table>
+        </div>
+
+        <br>
+        <a href="index.html">Back to Dashboard</a>
+    </div>
+
+    <script src="core-banking.js"></script>
+</body>
+</html>

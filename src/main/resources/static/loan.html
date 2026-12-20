@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Applications | Newgen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Loan Application</h1>
+        <p>Enter customer and loan details below.</p>
+
+        <form id="loanForm">
+            <label>Customer ID</label>
+            <input type="number" name="customerId" required>
+
+            <label>Loan Product</label>
+            <select name="product" required>
+                <option value="PERSONAL">Personal Loan</option>
+                <option value="EDUCATION">Education Loan</option>
+            </select>
+
+            <label>Branch Code</label>
+            <input type="text" name="branchCode" required>
+
+            <label>Branch Name</label>
+            <input type="text" name="branchName" required>
+
+            <label>Requested Amount (₹)</label>
+            <input type="number" name="amount" min="1" required>
+
+            <label>Tenure (Months)</label>
+            <input type="number" name="tenure" min="1" required>
+
+            <label>Monthly Income (₹)</label>
+            <input type="number" name="income" min="1" required>
+
+            <label>Existing Monthly Obligations (₹)</label>
+            <input type="number" name="obligations" min="0" value="0" required>
+
+            <button type="submit">Submit Application</button>
+        </form>
+
+        <div id="loanResult"></div>
+        <br>
+        <a href="index.html">Back to Dashboard</a>
+    </div>
+
+    <script src="loan.js"></script>
+</body>
+</html>

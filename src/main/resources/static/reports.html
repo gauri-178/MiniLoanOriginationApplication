@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Reports - Newgen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Newgen Loan Portal</h2>
+    <span>Reports Dashboard</span>
+</header>
+
+<main>
+    <section class="welcome">
+        <h1>Loan Management Reports</h1>
+        <p>Overview of customers, applications and disbursements.</p>
+        <a href="index.html" class="button">Back to Dashboard</a>
+    </section>
+
+    <section class="dashboard">
+        <div class="card">
+            <h3>Total Customers</h3>
+            <h1 id="totalCustomers">-</h1>
+        </div>
+
+        <div class="card">
+            <h3>Total Applications</h3>
+            <h1 id="totalApplications">-</h1>
+        </div>
+
+        <div class="card">
+            <h3>Approved Loans</h3>
+            <h1 id="approvedLoans">-</h1>
+        </div>
+
+        <div class="card">
+            <h3>Rejected Loans</h3>
+            <h1 id="rejectedLoans">-</h1>
+        </div>
+
+        <div class="card">
+            <h3>Disbursed Loans</h3>
+            <h1 id="disbursedLoans">-</h1>
+        </div>
+
+        <div class="card">
+            <h3>Total Disbursed Amount</h3>
+            <h1 id="totalDisbursedAmount">-</h1>
+        </div>
+    </section>
+
+    <p id="message">Loading report data...</p>
+</main>
+
+<script src="reports.js"></script>
+</body>
+</html>
